@@ -36,7 +36,7 @@ Whether your network uses static addressing, dynamic IPv4, or changing IPv6 dele
 
 Auto Alias is currently available as a public beta for testing and technical review.
 
-See the **User Guide** for installation, alias configuration, address-family selection, interface-group migration, and operational details.
+See the [**User Guide**](https://github.com/gebra-de/pfSense-pkg-dynnetalias.wiki.git) for installation, alias configuration, address-family selection, interface-group migration, and operational details.
 
 **Feedback, testing, and technical contributions are welcome.**
 
