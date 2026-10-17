@@ -12,7 +12,7 @@ Navigate to **Firewall → Auto Alias**.
 
 The overview displays all configured dynamic network aliases.
 
-<img width="1266" height="336" alt="alias_listing" src="https://github.com/user-attachments/assets/7001acf4-8894-4a51-b181-aaec16025451" />
+<img width="633" height="168" alt="alias_listing" src="https://github.com/user-attachments/assets/7001acf4-8894-4a51-b181-aaec16025451" />
 
 Each entry shows:
 
