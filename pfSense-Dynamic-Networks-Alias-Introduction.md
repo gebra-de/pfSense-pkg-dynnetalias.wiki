@@ -33,7 +33,7 @@ Whether your network uses static addressing, dynamic IPv4, or changing IPv6 dele
 ## Project Status
 
 **Current release: Version 1.0.0 for pfSense CE 2.9.0**
-The release provides guarded migration from interface groups and automatic refresh after native interface address and prefix events.
+> The release provides guarded migration from interface groups and automatic refresh after native interface address and prefix events.
 
 See the [**User Guide**](https://github.com/gebra-de/pfSense-pkg-dynnetalias/wiki/pfSense-Dynamic-Networks-Alias-%E2%80%94-User-Guide) for installation, alias configuration, address-family selection, interface-group migration, and operational details.
 
